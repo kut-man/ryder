@@ -1,5 +1,5 @@
+import { X } from "lucide-react";
 import { useEffect, useState } from "react";
-import { BsXLg } from "react-icons/bs";
 import ProductCard from "@/components/Products";
 import { useStore } from "@/context/StoreContext";
 
@@ -31,7 +31,7 @@ export default function Collections() {
           onClick={() => setSearchQuery("")}
           aria-label="Clear search"
         >
-          <BsXLg className="clear_search_icon" />
+          <X size={16} className="clear_search_icon" />
         </button>
       </div>
 

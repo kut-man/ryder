@@ -1,5 +1,5 @@
 import { useAuth0 } from "@auth0/auth0-react";
-import { deleteDoc, doc, getDoc, setDoc } from "firebase/firestore";
+import { deleteDoc, doc, getDoc, setDoc } from "firebase/firestore/lite";
 import {
   type ChangeEvent,
   type CSSProperties,
@@ -7,7 +7,7 @@ import {
   useRef,
   useState,
 } from "react";
-import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
+import { Link, useLocation, useNavigate, useParams } from "react-router";
 import Recommended from "@/components/Recommended";
 import { useStore } from "@/context/StoreContext";
 import { db } from "@/firebase-config";

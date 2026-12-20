@@ -1,7 +1,6 @@
+import { ChevronDown, ChevronUp, ShoppingCart } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { BiChevronDown, BiChevronUp } from "react-icons/bi";
-import { FiShoppingCart } from "react-icons/fi";
 import type { CartProduct } from "@/types/product";
 import { formatPrice, toPriceNumber } from "@/types/product";
 import Form from "./Form";
@@ -57,9 +56,10 @@ export default function CheckOutModal({
         className="dropDown"
         aria-expanded={isExpanded}
       >
-        <FiShoppingCart />
+        <ShoppingCart size={18} />
         <span>
-          Show order summary {isExpanded ? <BiChevronUp /> : <BiChevronDown />}
+          Show order summary{" "}
+          {isExpanded ? <ChevronUp size={16} /> : <ChevronDown size={16} />}
         </span>
       </button>
 

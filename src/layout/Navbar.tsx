@@ -1,8 +1,7 @@
 import { useAuth0 } from "@auth0/auth0-react";
+import { Plus, ShoppingBag, User } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { BiShoppingBag, BiUser } from "react-icons/bi";
-import { BsPlusLg } from "react-icons/bs";
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router";
 import "./style.css";
 
 interface NavbarProps {
@@ -54,16 +53,16 @@ export default function Navbar({ isAdmin, isAuth, notifyCart }: NavbarProps) {
       <div className="icons">
         {isAdmin && (
           <Link to="/addproduct" aria-label="Add product">
-            <BsPlusLg className="add_icon" />
+            <Plus size={18} className="add_icon" />
           </Link>
         )}
         {isAuth ? (
           <>
             <Link to="/user" aria-label="Profile">
-              <BiUser className="main_icons" />
+              <User size={22} className="main_icons" />
             </Link>
             <Link to="/cart" aria-label="Cart">
-              <BiShoppingBag className="main_icons" />
+              <ShoppingBag size={22} className="main_icons" />
             </Link>
           </>
         ) : (

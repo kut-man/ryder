@@ -1,10 +1,4 @@
-import {
-  FaEnvelope,
-  FaFacebook,
-  FaInstagram,
-  FaPhone,
-  FaPinterest,
-} from "react-icons/fa";
+import { Camera, Globe, Mail, Phone, Pin } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -18,13 +12,13 @@ export default function Footer() {
       <div className="footer-col">
         <h5>Call</h5>
         <a href="tel:+996500225119" aria-label="Call">
-          <FaPhone />
+          <Phone size={18} />
         </a>
       </div>
       <div className="footer-col">
         <h5>Write</h5>
         <a href="mailto:kutman.eshenkulov@alatoo.edu.kg" aria-label="Email">
-          <FaEnvelope />
+          <Mail size={18} />
         </a>
       </div>
       <div className="footer-col footer-social">
@@ -37,7 +31,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               aria-label="Instagram"
             >
-              <FaInstagram />
+              <Camera size={18} />
             </a>
             <a
               href="https://www.pinterest.com/kutmanesenkulov/_saved/"
@@ -45,7 +39,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               aria-label="Pinterest"
             >
-              <FaPinterest />
+              <Pin size={18} />
             </a>
             <a
               href="https://www.facebook.com/kutman.eshenkulov.50/"
@@ -53,7 +47,7 @@ export default function Footer() {
               rel="noopener noreferrer"
               aria-label="Facebook"
             >
-              <FaFacebook />
+              <Globe size={18} />
             </a>
           </li>
         </ul>

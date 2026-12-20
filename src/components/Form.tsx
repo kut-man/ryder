@@ -1,4 +1,4 @@
-import { IoIosArrowBack } from "react-icons/io";
+import { ChevronLeft } from "lucide-react";
 
 interface FormProps {
   onClose: () => void;
@@ -40,7 +40,7 @@ export default function Form({ onClose }: FormProps) {
       <input placeholder="Phone" type="tel" />
       <div className="orderButtons">
         <button type="button" onClick={onClose}>
-          <IoIosArrowBack />
+          <ChevronLeft size={16} />
           Return to cart
         </button>
         <button
