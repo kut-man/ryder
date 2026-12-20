@@ -1,24 +1,51 @@
-# About
-- Ryder is online woman clothing shop
-- Website deployed in [Github Pages](https://kut-man.github.io/ryder/)
-- If you want to get admin possibilities log in as 'admin@mail.com' password: 'Admin12345'
+# RYDER
 
-# Project Overview
-Ryder is an e-commerce web application built using React, designed to simulate an online shopping experience. It provides a user-friendly interface where users can browse and search for products, add items to their cart, and proceed to checkout. The project incorporates various features commonly found in e-commerce applications, such as product categories, product details, shopping cart management, and user authentication.
+Online women's clothing storefront built with React, TypeScript, Vite, Firebase Firestore, and Auth0.
 
+Live demo: [kut-man.github.io/ryder](https://kut-man.github.io/ryder/)
 
-# Features
-The React E-Commerce project includes the following features:
+## Features
 
-- User authentication: Users can sign up, log in, and log out to access their account.
-- Product browsing: Users can browse through different product categories and view details of individual products.
-- Search functionality: Users can search for specific products using keywords.
-- Shopping cart management: Users can add products to their cart, update quantities, and remove items.
-- Checkout process: Users can proceed to the checkout page to review their cart, enter shipping and payment information, and place an order.
-- Product Management (Admin): Admin users have access to special features for managing the product catalog, including:
-    * Add Product: Admins can add new products to the catalog, providing details such as product name, description, price, and images.
-    * Edit Product: Admins can edit existing product information, including product details and pricing.
-    * Remove Product: Admins can remove products from the catalog when they are no longer available or in stock.
+- **Authentication**: Sign in / sign out with Auth0 and view user profile details.
+- **Catalog & Search**: Browse collections, filter products by keyword, and view product details and recommendations.
+- **Shopping Cart & Checkout**: Persistent per-user cart backed by Firestore, quantity controls, and checkout modal.
+- **Admin Catalog Management**: Add, edit, and remove products in Firestore when signed in with the configured admin email.
 
-# Technologies Used
-React, React Router, Bootstrap, Firebase, Auth0, Formik, Yup
+## Tech Stack
+
+- **Frontend**: React 19, TypeScript, React Router 7, Formik, Yup, React Icons
+- **Build & Tooling**: Vite 8, ESLint 10, Prettier
+- **Backend Services**: Firebase Firestore, Auth0
+- **CI/CD**: GitHub Actions (typecheck, lint, format check, build, and GitHub Pages deploy)
+
+## Getting Started
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Copy `.env.example` to `.env` and fill in your Auth0 and Firebase values:
+   ```bash
+   cp .env.example .env
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Scripts
+
+- `npm run dev` — start Vite dev server
+- `npm run build` — run TypeScript project build and Vite production bundle
+- `npm run preview` — preview the production build locally
+- `npm run typecheck` — run TypeScript type checking
+- `npm run lint` — run ESLint
+- `npm run format` / `npm run format:check` — format or check formatting with Prettier
+
+## Deployment (GitHub Pages)
+
+Deployment is handled by `.github/workflows/deploy.yml` using GitHub Actions Pages:
+
+1. In GitHub **Settings -> Pages**, set **Source** to **GitHub Actions**.
+2. In GitHub **Settings -> Secrets and variables -> Actions -> Variables**, add the `VITE_*` variables listed in `.env.example`.
+3. Push to `main` (or trigger the workflow manually).
