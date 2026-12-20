@@ -5,9 +5,9 @@ import {
   doc,
   getDocs,
   setDoc,
-} from "firebase/firestore";
+} from "firebase/firestore/lite";
 import { useEffect, useMemo, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import CheckOutModal from "@/components/CheckOutModal";
 import Recommended from "@/components/Recommended";
 import Selected from "@/components/Selected";

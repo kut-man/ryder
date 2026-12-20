@@ -13,9 +13,9 @@ Live demo: [kut-man.github.io/ryder](https://kut-man.github.io/ryder/)
 
 ## Tech Stack
 
-- **Frontend**: React 19, TypeScript, React Router 7, Formik, Yup, React Icons
+- **Frontend**: React 19, TypeScript, React Router 7, React Hook Form, Zod, Lucide React
 - **Build & Tooling**: Vite 8, ESLint 10, Prettier
-- **Backend Services**: Firebase Firestore, Auth0
+- **Backend Services**: Firebase Firestore Lite, Auth0
 - **CI/CD**: GitHub Actions (typecheck, lint, format check, build, and GitHub Pages deploy)
 
 ## Getting Started

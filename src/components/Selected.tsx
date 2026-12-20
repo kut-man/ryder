@@ -1,5 +1,5 @@
-import { BiTrash } from "react-icons/bi";
-import { Link } from "react-router-dom";
+import { Trash2 } from "lucide-react";
+import { Link } from "react-router";
 import type { CartProduct } from "@/types/product";
 import { formatPrice, toPriceNumber } from "@/types/product";
 
@@ -70,7 +70,7 @@ export default function Selected({
           className="icon-button"
           aria-label={`Remove ${product.name} from cart`}
         >
-          <BiTrash />
+          <Trash2 size={16} />
         </button>
       </div>
     </div>

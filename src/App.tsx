@@ -1,5 +1,5 @@
 import { useAuth0 } from "@auth0/auth0-react";
-import { collection, getDocs } from "firebase/firestore";
+import { collection, getDocs } from "firebase/firestore/lite";
 import {
   lazy,
   type ReactNode,
@@ -9,13 +9,7 @@ import {
   useMemo,
   useState,
 } from "react";
-import {
-  HashRouter,
-  Navigate,
-  Route,
-  Routes,
-  useLocation,
-} from "react-router-dom";
+import { HashRouter, Navigate, Route, Routes, useLocation } from "react-router";
 import ErrorBoundary from "@/components/ErrorBoundary";
 import { StoreContext } from "@/context/StoreContext";
 import { db } from "@/firebase-config";

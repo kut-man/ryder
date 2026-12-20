@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 import type { Product } from "@/types/product";
 import { formatPrice } from "@/types/product";
 import "./style.css";
